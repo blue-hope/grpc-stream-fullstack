@@ -1,3 +1,5 @@
+
+
 # grpc-stream-fullstack
 
 chat application build with grpc named `qhat`
@@ -17,7 +19,7 @@ $ ./gradlew build
 ```
 
 ### web
-* sync `.proto` files on `grpc/`
+* sync `.proto` files on `grpc/qhat/`
 
 ```bash
 $ yarn syncProtobuf
